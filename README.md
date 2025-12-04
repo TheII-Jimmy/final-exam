@@ -13,7 +13,7 @@ This project is about creating an OOP styled program to mkae a delivery service.
 - Assign order to driver
 
 ## How to run
-You can using this code
+You can run using this code
 ```bash
 python delivery_system.py
 ```
